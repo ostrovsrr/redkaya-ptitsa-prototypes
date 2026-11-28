@@ -1,0 +1,1096 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Редкая птица — гостевой дом для взрослых в Абрау-Дюрсо</title>
+<meta name="description" content="Камерный гостевой дом в Абрау-Дюрсо: несколько номеров для двоих, сад с купелью, озеро в 3–5 минутах пешком по лесной тропинке. Для взрослых, дети с 12 лет. Бронирование по телефону — звоните Анне.">
+<meta name="theme-color" content="#1C1830">
+<link rel="canonical" href="https://example.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Редкая птица">
+<meta property="og:title" content="Редкая птица — гостевой дом для взрослых в Абрау-Дюрсо">
+<meta property="og:description" content="Сад с купелью, игристое Абрау в подарок, озеро в трёх минутах по лесной тропинке. Звоните Анне.">
+<meta property="og:image" content="../../assets/photos/house-wisteria.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="683">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
+
+<!--
+  ==== КОНТАКТЫ ====
+  Телефон и Telegram задаются ТОЛЬКО здесь, в JSON-LD ниже:
+    "telephone"  → все кнопки «Позвонить», ссылка WhatsApp (wa.me/<цифры>) и показ номера на странице
+    "sameAs"     → первая ссылка t.me/... используется для кнопок Telegram
+  Скрипт внизу страницы сам разнесёт значения по всем кнопкам.
+-->
+<script type="application/ld+json" id="contact-data">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "Редкая птица",
+  "description": "Камерный гостевой дом для взрослых в Абрау-Дюрсо: номера для двоих, сад с купелью, озеро в 3–5 минутах пешком.",
+  "telephone": "+7 (900) 000-00-00",
+  "sameAs": ["https://t.me/redkaya_ptitsa"],
+  "image": "../../assets/photos/house-wisteria.jpg",
+  "priceRange": "от 6 500 ₽ за ночь",
+  "checkinTime": "14:00",
+  "checkoutTime": "12:00",
+  "petsAllowed": false,
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ул. имени Петра Косенко, 11",
+    "addressLocality": "село Абрау-Дюрсо",
+    "addressRegion": "Краснодарский край, г.о. Новороссийск",
+    "addressCountry": "RU"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 44.682908, "longitude": 37.591685 },
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Wi-Fi по всей территории", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Парковка на территории", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Купель во дворе", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Мангал и летняя кухня", "value": true }
+  ],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "bestRating": "5", "reviewCount": "24" }
+}
+</script>
+
+<style>
+:root{
+  --paper:#F6F1E7;
+  --paper-2:#EDE5D6;
+  --ink:#1C1830;
+  --ink-2:#3A3452;
+  --muted:#5E5873;
+  --violet:#5A3E9E;
+  --wisteria:#C4B2EE;
+  --wisteria-soft:#E6DDF8;
+  --lake:#0D7472;
+  --lake-bright:#3CC4B6;
+  --ochre:#F2B43A;
+  --ochre-soft:#FBE3AE;
+  --line:rgba(28,24,48,.14);
+  --radius:22px;
+  --radius-sm:14px;
+  --gutter:16px;
+  --maxw:1280px;
+  --font-display:"Unbounded", "Arial Black", system-ui, sans-serif;
+  --font-body:"Onest", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --bar-h:0px;
+  color-scheme: light;
+}
+@media (min-width:720px){ :root{ --gutter:32px; } }
+@media (max-width:899px){ :root{ --bar-h:76px; } }
+
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; scroll-behavior:smooth; scroll-padding-top:76px; }
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:var(--font-body); font-size:17px; line-height:1.55;
+  padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom));
+  overflow-x:hidden;
+}
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; }
+button{ font:inherit; color:inherit; }
+:focus-visible{ outline:3px solid var(--violet); outline-offset:3px; border-radius:6px; }
+.sr-only{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+.wrap{ max-width:var(--maxw); margin:0 auto; padding:0 var(--gutter); }
+.icon{ width:24px; height:24px; flex:none; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.icon--fill{ fill:currentColor; stroke:none; }
+
+/* ---------- type ---------- */
+.display{ font-family:var(--font-display); font-weight:700; letter-spacing:-.025em; line-height:1; margin:0; }
+.h2{ font-family:var(--font-display); font-weight:700; letter-spacing:-.02em; line-height:1.04; font-size:clamp(30px, 6.4vw, 64px); margin:0 0 18px; text-wrap:balance; }
+.h2--md{ font-size:clamp(30px, 6.4vw, 52px); }
+@media (min-width:900px){ .h2--md{ font-size:clamp(34px, 3.8vw, 52px); } }
+.lead{ font-size:clamp(18px, 2.1vw, 21px); line-height:1.5; color:var(--ink-2); max-width:36em; margin:0; }
+.eyebrow{
+  display:inline-flex; align-items:center; gap:10px; margin:0 0 18px;
+  font-weight:600; font-size:13px; letter-spacing:.12em; text-transform:uppercase;
+}
+.eyebrow .mark{ width:26px; height:26px; }
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  min-height:56px; padding:0 26px; border-radius:999px; border:2px solid transparent;
+  font-weight:700; font-size:17px; text-decoration:none; cursor:pointer;
+  transition:transform .15s ease, background-color .15s ease, box-shadow .15s ease;
+}
+.btn:hover{ transform:translateY(-2px); }
+.btn:active{ transform:translateY(0); }
+.btn--call{ background:var(--ink); color:var(--paper); box-shadow:0 6px 0 var(--violet); }
+.btn--call:hover{ box-shadow:0 8px 0 var(--violet); }
+.btn--ochre{ background:var(--ochre); color:var(--ink); box-shadow:0 6px 0 var(--ink); }
+.btn--ochre:hover{ box-shadow:0 8px 0 var(--ink); }
+.btn--ghost{ border-color:currentColor; background:transparent; }
+.btn--sm{ min-height:44px; padding:0 18px; font-size:15px; }
+.btn-row{ display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+.chip-link{
+  display:inline-flex; align-items:center; gap:8px; min-height:48px; padding:0 18px;
+  border-radius:999px; border:2px solid var(--ink); text-decoration:none; font-weight:600;
+  background:transparent; transition:background-color .15s ease;
+}
+.chip-link:hover{ background:var(--ink); color:var(--paper); }
+
+/* ---------- header ---------- */
+.site-head{
+  position:sticky; top:0; z-index:40;
+  background:color-mix(in srgb, var(--paper) 92%, transparent);
+  -webkit-backdrop-filter:saturate(1.4) blur(10px); backdrop-filter:saturate(1.4) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.site-head .wrap{ display:flex; align-items:center; gap:20px; height:64px; }
+.brand{ display:inline-flex; align-items:center; gap:10px; text-decoration:none; font-family:var(--font-display); font-weight:700; font-size:17px; letter-spacing:-.01em; white-space:nowrap; }
+.brand .mark{ width:34px; height:34px; }
+.nav{ display:none; gap:24px; margin-left:auto; font-weight:500; font-size:15px; }
+.nav a{ text-decoration:none; padding:6px 0; border-bottom:2px solid transparent; }
+.nav a:hover{ border-color:var(--violet); }
+.head-call{ margin-left:auto; }
+.head-call .num{ display:none; }
+@media (max-width:419px){
+  .site-head .wrap{ gap:10px; }
+  .brand{ font-size:15.5px; }
+  .head-call .icon{ display:none; }
+  .head-call{ padding:0 16px; }
+}
+@media (min-width:1000px){
+  .nav{ display:flex; }
+  .head-call{ margin-left:8px; }
+  .head-call .num{ display:inline; }
+  .head-call .lbl{ display:none; }
+}
+
+/* ---------- hero ---------- */
+.hero{ padding:28px 0 56px; position:relative; }
+.hero-grid{ display:grid; gap:32px; }
+.hero .eyebrow{ color:var(--violet); }
+.wordmark{
+  font-family:var(--font-display); font-weight:800; letter-spacing:-.045em; line-height:.9;
+  font-size:clamp(60px, 18.5vw, 132px); margin:0 0 22px; color:var(--ink);
+}
+.wordmark span{ display:block; }
+.wordmark .w2{ display:flex; align-items:flex-end; gap:.12em; color:var(--violet); }
+.wordmark .w2 svg{ width:.78em; height:.78em; flex:none; transform:translateY(-.06em); }
+.hero .lead{ margin-bottom:26px; }
+.hero .lead b{ color:var(--ink); font-weight:600; }
+.hero-meta{ display:flex; flex-wrap:wrap; gap:10px; margin-top:26px; }
+.rating-pill{
+  display:inline-flex; align-items:baseline; gap:8px; padding:8px 14px; border-radius:999px;
+  background:var(--paper-2); font-size:14px; color:var(--ink-2);
+}
+.rating-pill b{ font-family:var(--font-display); font-size:16px; color:var(--ink); }
+
+.collage{ position:relative; display:grid; grid-template-columns:1.1fr 1fr; gap:10px; }
+.collage figure{ margin:0; border-radius:var(--radius); overflow:hidden; background:var(--paper-2); }
+.collage img{ width:100%; height:100%; object-fit:cover; }
+.collage .c1{ grid-column:1 / -1; aspect-ratio:3/2; }
+.collage .c2{ aspect-ratio:4/5; }
+.collage .c3{ aspect-ratio:4/5; border-radius:999px 999px var(--radius) var(--radius); }
+.collage .c1 img{ object-position:40% 50%; }
+.sticker{
+  position:absolute; right:-6px; top:calc(66vw * .66 - 64px); width:118px; height:118px;
+  border-radius:50%; background:var(--ochre); color:var(--ink); display:grid; place-items:center;
+  box-shadow:0 0 0 6px var(--paper);
+}
+.sticker svg.ring{ position:absolute; inset:0; width:100%; height:100%; animation:spin 22s linear infinite; }
+.sticker .core{ font-family:var(--font-display); font-weight:800; font-size:28px; line-height:1; letter-spacing:-.03em; }
+@keyframes spin{ to{ transform:rotate(360deg); } }
+
+@media (min-width:900px){
+  .hero{ padding:48px 0 80px; }
+  .hero-grid{ grid-template-columns:1.08fr 1fr; align-items:center; gap:48px; }
+  .wordmark{ font-size:clamp(84px, 8.6vw, 132px); }
+  .sticker{ top:auto; bottom:calc(50% - 70px); right:auto; left:-56px; width:140px; height:140px; }
+  .sticker .core{ font-size:32px; }
+}
+
+/* ---------- ticker ---------- */
+.ticker{ background:var(--ink); color:var(--paper); overflow:hidden; border-block:0; }
+.ticker-track{ display:flex; width:max-content; animation:ticker 38s linear infinite; }
+.ticker ul{ display:flex; margin:0; padding:16px 0; list-style:none; }
+.ticker li{ display:flex; align-items:center; gap:22px; padding-right:22px; font-family:var(--font-display); font-weight:500; font-size:clamp(16px, 2.2vw, 22px); white-space:nowrap; }
+.ticker li::after{ content:""; width:12px; height:12px; border-radius:50%; background:var(--ochre); }
+.ticker li:nth-child(3n+2)::after{ background:var(--lake-bright); }
+.ticker li:nth-child(3n)::after{ background:var(--wisteria); }
+@keyframes ticker{ to{ transform:translateX(-50%); } }
+
+/* ---------- sections ---------- */
+.section{ padding:72px 0; }
+@media (min-width:900px){ .section{ padding:112px 0; } }
+.section-head{ max-width:860px; margin-bottom:36px; }
+@media (min-width:900px){ .section-head{ margin-bottom:56px; } }
+
+/* reasons */
+.reasons{ display:grid; gap:14px; grid-template-columns:1fr; counter-reset:r; }
+.reason{
+  position:relative; border-radius:var(--radius); padding:24px 22px 26px; overflow:hidden;
+  display:flex; flex-direction:column; gap:10px; min-height:240px;
+}
+.reason .num{ font-family:var(--font-display); font-weight:500; font-size:13px; letter-spacing:.08em; opacity:.8; }
+.reason .big{ font-family:var(--font-display); font-weight:800; font-size:clamp(56px, 15vw, 96px); line-height:.9; letter-spacing:-.05em; margin-top:6px; }
+.reason h3{ font-family:var(--font-display); font-weight:700; font-size:20px; line-height:1.15; margin:auto 0 0; padding-top:18px; letter-spacing:-.01em; }
+.reason p{ margin:0; font-size:16px; line-height:1.5; max-width:32em; }
+.r1{ background:var(--violet); color:#fff; }
+.r2{ background:var(--ochre); color:var(--ink); }
+.r3{ background:var(--lake); color:#fff; }
+.r4{ background:var(--ink); color:var(--paper); }
+.r5{ background:var(--wisteria); color:var(--ink); }
+.reason.has-photo{ padding-right:44%; }
+.reason .ph{ position:absolute; top:0; right:0; bottom:0; width:40%; margin:0; }
+.reason .ph img{ width:100%; height:100%; object-fit:cover; }
+.r4 .big, .r5 .big{ font-size:clamp(30px, 8.6vw, 64px); }
+@media (max-width:719px){ .reason.has-photo{ padding-right:calc(36% + 18px); } .reason .ph{ width:36%; } }
+@media (min-width:720px){
+  .reasons{ grid-template-columns:repeat(6, 1fr); }
+  .r1{ grid-column:span 2; } .r2{ grid-column:span 2; } .r3{ grid-column:span 2; }
+  .r4{ grid-column:span 3; } .r5{ grid-column:span 3; }
+  .reason{ min-height:300px; padding:28px; }
+}
+
+/* host */
+.host{ background:var(--wisteria-soft); }
+.host-grid{ display:grid; gap:32px; align-items:center; }
+.host-photos{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.host-photos figure{ margin:0; border-radius:var(--radius); overflow:hidden; aspect-ratio:3/4; }
+.host-photos figure:nth-child(2){ margin-top:40px; }
+.host-photos img{ width:100%; height:100%; object-fit:cover; }
+.pull{
+  margin:36px 0 0; padding:34px 24px 22px; background:var(--paper); border-radius:var(--radius);
+  font-size:18px; line-height:1.5; position:relative;
+}
+.pull::before{ content:"«"; position:absolute; top:-22px; left:18px; font-family:var(--font-display); font-weight:800; font-size:56px; line-height:1; color:var(--violet); }
+.pull p{ margin:0 0 8px; }
+.pull cite{ font-style:normal; font-size:14px; color:var(--muted); }
+@media (min-width:900px){ .host-grid{ grid-template-columns:1fr 1fr; gap:72px; } }
+
+/* rooms */
+.rooms-grid{ display:grid; gap:36px; }
+.room-shots{ display:grid; grid-template-columns:repeat(2, 1fr); gap:10px; }
+.room-shots button{ padding:0; border:0; background:var(--paper-2); border-radius:var(--radius-sm); overflow:hidden; cursor:zoom-in; aspect-ratio:3/4; }
+.room-shots button:first-child{ grid-column:1 / -1; aspect-ratio:3/2; border-radius:var(--radius); }
+.room-shots img{ width:100%; height:100%; object-fit:cover; transition:transform .5s ease; }
+.room-shots button:hover img{ transform:scale(1.03); }
+@media (max-width:899px){ .room-shots button:nth-child(n+4){ display:none; } }
+.room-types{ display:flex; flex-wrap:wrap; gap:8px; margin:0 0 24px; padding:0; list-style:none; }
+.room-types li{ padding:8px 14px; border-radius:999px; border:1.5px solid var(--ink); font-size:14px; font-weight:600; }
+.spec{ display:flex; gap:14px; margin:0 0 24px; flex-wrap:wrap; }
+.spec div{ background:var(--ink); color:var(--paper); border-radius:var(--radius-sm); padding:14px 18px; }
+.spec b{ display:block; font-family:var(--font-display); font-size:28px; line-height:1; letter-spacing:-.03em; }
+.spec span{ font-size:13px; opacity:.85; }
+.checklist{ display:grid; grid-template-columns:1fr; gap:2px; margin:0 0 28px; padding:0; list-style:none; }
+.checklist li{ display:flex; gap:14px; align-items:center; padding:11px 0; border-bottom:1px solid var(--line); font-size:16px; line-height:1.35; }
+.checklist .icon{ width:26px; height:26px; color:var(--violet); }
+@media (min-width:560px){ .checklist{ grid-template-columns:1fr 1fr; column-gap:28px; } }
+.price-cta{ display:flex; flex-wrap:wrap; align-items:center; gap:18px 24px; padding:22px; border-radius:var(--radius); background:var(--ochre-soft); }
+.price-cta .p{ font-family:var(--font-display); font-weight:700; font-size:22px; letter-spacing:-.02em; line-height:1.1; }
+.price-cta .p small{ display:block; font-family:var(--font-body); font-weight:500; font-size:14px; color:var(--ink-2); letter-spacing:0; margin-top:4px; }
+.note{ font-size:14px; color:var(--muted); margin:14px 0 0; }
+@media (min-width:900px){ .rooms-grid{ grid-template-columns:1.05fr 1fr; gap:64px; align-items:start; } .room-shots{ position:sticky; top:96px; } }
+
+/* yard / gallery */
+.yard-head{ display:grid; gap:8px; }
+@media (min-width:1000px){ .yard-head{ grid-template-columns:1fr 1fr; gap:64px; align-items:end; } .yard-head .h2{ margin:0; } }
+.yard{ background:var(--ink); color:var(--paper); overflow:hidden; }
+.yard .lead{ color:rgba(246,241,231,.82); }
+.yard .eyebrow{ color:var(--ochre); }
+.yard-feats{ display:flex; flex-wrap:wrap; gap:8px; margin:26px 0 0; padding:0; list-style:none; }
+.yard-feats li{ padding:9px 15px; border-radius:999px; background:rgba(246,241,231,.1); font-size:15px; font-weight:500; }
+.strip-wrap{ position:relative; margin-top:40px; }
+.strip{
+  display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; overscroll-behavior-x:contain;
+  padding:0 var(--gutter) 8px; scrollbar-width:none;
+  scroll-padding-inline:var(--gutter);
+}
+.strip::-webkit-scrollbar{ display:none; }
+@media (min-width:1344px){ .strip{ padding-inline:calc((100vw - var(--maxw)) / 2 + var(--gutter)); scroll-padding-inline:calc((100vw - var(--maxw)) / 2 + var(--gutter)); } }
+.strip button{
+  flex:none; scroll-snap-align:start; padding:0; border:0; cursor:zoom-in;
+  width:min(68vw, 300px); aspect-ratio:3/4; border-radius:var(--radius); overflow:hidden; background:var(--ink-2);
+  position:relative;
+}
+.strip button.wide{ width:min(88vw, 520px); }
+.strip img{ width:100%; height:100%; object-fit:cover; transition:transform .5s ease; }
+.strip button:hover img{ transform:scale(1.04); }
+.strip figcaption{
+  position:absolute; left:12px; bottom:12px; padding:6px 12px; border-radius:999px;
+  background:var(--paper); color:var(--ink); font-size:13px; font-weight:600;
+}
+.strip-ctrl{ display:flex; gap:10px; justify-content:flex-end; margin-top:16px; }
+.round-btn{
+  width:52px; height:52px; border-radius:50%; display:grid; place-items:center; cursor:pointer;
+  border:2px solid currentColor; background:transparent; transition:background-color .15s, color .15s;
+}
+.yard .round-btn:hover{ background:var(--paper); color:var(--ink); }
+.round-btn.prev .icon{ transform:scaleX(-1); }
+
+/* routes */
+.routes{ display:grid; gap:14px; grid-template-columns:1fr; }
+.route{ border-radius:var(--radius); overflow:hidden; background:#fff; border:1.5px solid var(--line); display:flex; flex-direction:column; }
+.route figure{ margin:0; aspect-ratio:16/10; overflow:hidden; background:var(--paper-2); }
+.route img{ width:100%; height:100%; object-fit:cover; }
+.route .body{ padding:20px 20px 22px; display:flex; flex-direction:column; gap:8px; flex:1; }
+.route .time{ display:flex; align-items:center; gap:10px; font-family:var(--font-display); font-weight:800; font-size:30px; letter-spacing:-.03em; line-height:1; color:var(--lake); }
+.route .time .icon{ width:28px; height:28px; stroke-width:2; }
+.route .time{ flex-wrap:wrap; white-space:nowrap; row-gap:6px; }
+.route .time small{ flex-basis:100%; font-family:var(--font-body); font-size:14px; font-weight:600; letter-spacing:.02em; text-transform:uppercase; }
+.route h3{ font-family:var(--font-display); font-weight:700; font-size:19px; margin:6px 0 0; letter-spacing:-.01em; line-height:1.2; }
+.route p{ margin:0; font-size:15.5px; color:var(--ink-2); }
+.route.accent{ background:var(--lake); color:#fff; border-color:var(--lake); }
+.route.accent .time{ color:#FFD98A; }
+.route.accent .time small{ color:#fff; }
+.route.accent p{ color:rgba(255,255,255,.9); }
+@media (max-width:639px){
+  .routes{ display:flex; overflow-x:auto; scroll-snap-type:x mandatory; margin:0 calc(-1 * var(--gutter)); padding:0 var(--gutter) 6px; scroll-padding-inline:var(--gutter); scrollbar-width:none; }
+  .routes::-webkit-scrollbar{ display:none; }
+  .route{ flex:none; width:82vw; scroll-snap-align:start; }
+}
+.swipe-hint{ display:none; margin:12px 0 0; font-size:14px; color:var(--muted); }
+@media (max-width:639px){ .swipe-hint{ display:block; } }
+@media (min-width:640px){ .routes{ grid-template-columns:1fr 1fr; } }
+@media (min-width:1000px){
+  .routes{ grid-template-columns:repeat(6, 1fr); }
+  .route{ grid-column:span 2; }
+  .route:nth-child(1), .route:nth-child(2){ grid-column:span 3; }
+}
+.airports{ margin-top:22px; display:flex; flex-wrap:wrap; gap:10px 22px; font-size:15px; color:var(--ink-2); }
+.airports b{ color:var(--ink); }
+
+/* reviews */
+.reviews{ background:var(--violet); color:#fff; }
+.reviews .eyebrow{ color:var(--ochre); }
+.scores{ display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; margin-bottom:40px; }
+.score{ border-radius:var(--radius); background:rgba(255,255,255,.1); padding:16px 14px; }
+.score b{ display:block; font-family:var(--font-display); font-weight:800; font-size:clamp(34px, 9vw, 72px); line-height:1; letter-spacing:-.05em; }
+.score span{ display:block; font-size:13px; margin-top:8px; line-height:1.3; opacity:.92; }
+.score:first-child{ background:var(--ochre); color:var(--ink); }
+.quotes{ columns:1; column-gap:14px; }
+@media (max-width:719px){
+  .quotes{ display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; margin:0 calc(-1 * var(--gutter)); padding:0 var(--gutter) 6px; scroll-padding-inline:var(--gutter); scrollbar-width:none; align-items:stretch; }
+  .quotes::-webkit-scrollbar{ display:none; }
+  .quote{ flex:none; width:84vw; margin:0; scroll-snap-align:start; display:flex; flex-direction:column; justify-content:space-between; }
+}
+.quote{
+  break-inside:avoid; margin:0 0 14px; padding:22px 22px 20px; border-radius:var(--radius);
+  background:var(--paper); color:var(--ink);
+}
+.quote .stars{ display:flex; gap:3px; color:var(--ochre); margin-bottom:12px; }
+.quote .stars .icon{ width:18px; height:18px; }
+.quote p{ margin:0 0 14px; font-size:16.5px; line-height:1.5; }
+.quote footer{ font-size:14px; color:var(--muted); }
+.quote footer b{ color:var(--ink); font-weight:600; }
+.quote.big p{ font-family:var(--font-display); font-weight:500; font-size:19px; line-height:1.35; letter-spacing:-.01em; }
+@media (min-width:720px){ .quotes{ columns:2; } }
+@media (min-width:1100px){ .quotes{ columns:3; } .scores{ gap:14px; } .score{ padding:24px; } .score span{ font-size:15px; } }
+.reviews .after{ margin-top:30px; display:flex; flex-wrap:wrap; gap:14px 22px; align-items:center; }
+.reviews .after p{ margin:0; font-size:17px; max-width:30em; }
+
+/* rules + faq */
+.rules{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; margin-bottom:48px; }
+.rule{ border-radius:var(--radius-sm); padding:18px 16px; border:2px solid var(--ink); display:flex; flex-direction:column; gap:6px; }
+.rule b{ font-family:var(--font-display); font-weight:800; font-size:clamp(24px, 6vw, 36px); line-height:1; letter-spacing:-.04em; }
+.rule span{ font-size:14.5px; line-height:1.35; color:var(--ink-2); }
+.rule.fill{ background:var(--ink); color:var(--paper); }
+.rule.fill span{ color:rgba(246,241,231,.82); }
+@media (min-width:900px){ .rules{ grid-template-columns:repeat(3, minmax(0,1fr)); gap:14px; } .rule{ padding:24px; flex-direction:row; align-items:center; gap:20px; } .rule b{ flex:none; min-width:3.6em; } }
+.faq-grid{ display:grid; gap:28px; }
+@media (min-width:900px){ .faq-grid{ grid-template-columns:.8fr 1.2fr; gap:64px; } }
+.faq details{ border-bottom:1.5px solid var(--ink); }
+.faq details:first-child{ border-top:1.5px solid var(--ink); }
+.faq summary{
+  list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px;
+  padding:20px 0; font-family:var(--font-display); font-weight:700; font-size:clamp(17px, 2.2vw, 20px); letter-spacing:-.01em; line-height:1.25;
+}
+.faq summary::-webkit-details-marker{ display:none; }
+.faq summary .pm{ flex:none; width:36px; height:36px; border-radius:50%; background:var(--ochre); display:grid; place-items:center; transition:transform .2s ease; }
+.faq details[open] summary .pm{ transform:rotate(45deg); background:var(--wisteria); }
+.faq .ans{ padding:0 0 22px; max-width:40em; color:var(--ink-2); }
+.faq .ans p{ margin:0 0 10px; }
+.faq .ans a{ color:var(--violet); font-weight:600; }
+
+/* location */
+.location{ background:var(--paper-2); }
+.loc-grid{ display:grid; gap:28px; }
+@media (min-width:900px){ .loc-grid{ grid-template-columns:.9fr 1.1fr; gap:56px; align-items:stretch; } }
+.addr{ font-family:var(--font-display); font-weight:700; font-size:clamp(20px, 2.6vw, 28px); line-height:1.25; letter-spacing:-.015em; margin:0 0 16px; }
+.loc-list{ margin:24px 0 26px; padding:0; list-style:none; display:grid; gap:12px; }
+.loc-list li{ display:flex; gap:12px; align-items:flex-start; }
+.loc-list .icon{ color:var(--lake); margin-top:1px; }
+.map{ border-radius:var(--radius); overflow:hidden; min-height:340px; background:var(--wisteria-soft); position:relative; border:2px solid var(--ink); }
+.map iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; }
+
+/* final */
+.final{ background:var(--ochre); color:var(--ink); text-align:left; position:relative; overflow:hidden; }
+.final .mark-bg{ position:absolute; right:-60px; bottom:-40px; width:min(70vw, 560px); height:auto; opacity:.14; pointer-events:none; }
+.final h2{ font-family:var(--font-display); font-weight:800; font-size:clamp(46px, 12vw, 148px); line-height:.92; letter-spacing:-.05em; margin:0 0 22px; }
+.final .lead{ color:var(--ink); margin-bottom:28px; }
+.bignum{
+  display:inline-flex; align-items:center; gap:14px; flex-wrap:wrap;
+  font-family:var(--font-display); font-weight:700; font-size:clamp(26px, 6.8vw, 64px); letter-spacing:-.03em; line-height:1.05;
+  text-decoration:none; margin:0 0 28px; background:none; border:0; padding:0; cursor:pointer; text-align:left;
+}
+.bignum .hint{ font-family:var(--font-body); font-size:14px; font-weight:600; letter-spacing:0; padding:8px 14px; border-radius:999px; background:var(--ink); color:var(--paper); display:inline-flex; gap:8px; align-items:center; }
+.bignum .hint .icon{ width:18px; height:18px; }
+.final .btn--call{ box-shadow:0 6px 0 var(--paper); }
+.final .chip-link{ border-color:var(--ink); }
+
+/* footer */
+.site-foot{ background:var(--ink); color:rgba(246,241,231,.8); padding:40px 0 48px; font-size:14px; }
+.site-foot .wrap{ display:grid; gap:18px; }
+.site-foot .brand{ color:var(--paper); }
+.site-foot p{ margin:0; }
+@media (min-width:900px){ .site-foot .wrap{ grid-template-columns:1fr auto; align-items:end; } }
+
+/* sticky mobile bar */
+.callbar{
+  position:fixed; left:0; right:0; bottom:0; z-index:50;
+  padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+  background:var(--paper); border-top:1px solid var(--line);
+  display:grid; grid-template-columns:1fr 56px 56px; gap:8px;
+  box-shadow:0 -8px 24px rgba(28,24,48,.08);
+}
+.callbar a{ display:flex; align-items:center; justify-content:center; gap:10px; min-height:56px; border-radius:16px; text-decoration:none; font-weight:700; }
+.callbar .cb-call{ background:var(--ink); color:var(--paper); font-size:17px; }
+.callbar .cb-wa{ background:var(--lake); color:#fff; }
+.callbar .cb-tg{ background:var(--wisteria); color:var(--ink); }
+@media (min-width:900px){ .callbar{ display:none; } }
+
+/* toast */
+.toast{
+  position:fixed; left:50%; bottom:calc(var(--bar-h) + 24px); transform:translate(-50%, 20px); z-index:70;
+  background:var(--ink); color:var(--paper); padding:12px 20px; border-radius:999px; font-weight:600; font-size:15px;
+  opacity:0; pointer-events:none; transition:opacity .2s ease, transform .2s ease; white-space:nowrap;
+}
+.toast.show{ opacity:1; transform:translate(-50%, 0); }
+
+/* lightbox */
+.lightbox{ border:0; padding:0; margin:0; width:100vw; height:100dvh; max-width:none; max-height:none; background:rgba(16,13,30,.94); color:var(--paper); }
+.lightbox::backdrop{ background:rgba(16,13,30,.94); }
+.lb-inner{ position:absolute; inset:0; display:grid; grid-template-rows:auto 1fr auto; }
+.lb-top{ display:flex; justify-content:space-between; align-items:center; padding:14px 16px; font-size:14px; }
+.lb-stage{ position:relative; display:grid; place-items:center; padding:0 12px; min-height:0; }
+.lb-stage img{ max-width:100%; max-height:calc(100dvh - 170px); object-fit:contain; border-radius:12px; }
+.lb-bottom{ display:flex; justify-content:center; gap:14px; padding:14px 16px calc(18px + env(safe-area-inset-bottom)); }
+.lightbox .round-btn{ color:var(--paper); }
+.lightbox .round-btn:hover{ background:var(--paper); color:var(--ink); }
+
+@media (prefers-reduced-motion: reduce){
+  html{ scroll-behavior:auto; }
+  *,*::before,*::after{ animation:none !important; transition:none !important; }
+  .ticker-track{ transform:none; }
+}
+</style>
+</head>
+<body>
+
+<!-- SVG: фирменный знак и иконки -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="mark" viewBox="0 0 64 64">
+      <path style="fill:var(--mark-crest, #F2B43A)" d="M29.5 23.5C26 16 21.5 11 14 7.5c8.5.8 15.6 6 18.4 14.6z"/>
+      <path style="fill:var(--mark-crest, #F2B43A)" d="M33 21.5C32.6 13.5 30.8 8 27 2.5c5.6 3.6 9 10 9.4 18.4z"/>
+      <path style="fill:var(--mark-crest, #F2B43A)" d="M36.6 22.4c2.6-7 6.2-11.2 11.8-14-3.4 5-5.4 10.2-6 16z"/>
+      <path style="fill:var(--mark-body, #1C1830)" d="M18.5 41.5C18.5 31 25.9 22 35.4 22 45 22 50.5 29 50.5 38.5 50.5 50 42 56 32 56H6l9.2-8.4c-.9-1.7-1.7-3.8-1.7-6.1z"/>
+      <path style="fill:var(--mark-beak, #F2B43A)" d="M49.6 31.2 62 35.2l-11.6 3.7z"/>
+      <circle style="fill:var(--mark-eye, #F6F1E7)" cx="42.4" cy="32.4" r="2.6"/>
+      <path style="fill:var(--mark-wing, #C4B2EE)" d="M21.5 42.8c5 6.6 14.6 8.6 22.2 3.4-8.2 1.4-15.2-.2-22.2-3.4z"/>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.2 3.5h3.4l1.9 4.8-2.4 1.5a11.5 11.5 0 0 0 6.1 6.1l1.5-2.4 4.8 1.9v3.4a2 2 0 0 1-2.1 2A16.7 16.7 0 0 1 3.2 5.6a2 2 0 0 1 2-2.1z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M8.6 8.2c.2-.4.5-.5.8-.5h.6l1 2.2-.7.9a6 6 0 0 0 2.9 2.9l.9-.7 2.2 1v.6c0 .3-.1.6-.5.8-.9.5-2 .5-3-.1a9.4 9.4 0 0 1-3.9-3.9c-.6-1-.6-2.1-.3-3.2z"/></symbol>
+    <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21 4.2 2.9 11.3c-.8.3-.8 1.2 0 1.5l4.5 1.5 1.7 5.4c.2.6.9.8 1.4.4l2.6-2.2 4.7 3.5c.6.4 1.4.1 1.5-.6L22 5.4c.2-.9-.3-1.5-1-1.2z"/><path d="m7.4 14.3 10-6.6-7.6 8.1-.6 3.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5"/><path d="M15.5 8.5V5.8a2.3 2.3 0 0 0-2.3-2.3H5.8a2.3 2.3 0 0 0-2.3 2.3v7.4a2.3 2.3 0 0 0 2.3 2.3h2.7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3-4.6-4.5 6.4-.9z"/></symbol>
+    <symbol id="i-area" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 5.5V19M21 19v-5.5a3 3 0 0 0-3-3h-7.5V16M3 16h18"/><circle cx="6.8" cy="12.8" r="1.9"/></symbol>
+    <symbol id="i-window" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 3v18M4 12.5h16"/></symbol>
+    <symbol id="i-door" viewBox="0 0 24 24"><path d="M6.5 21V4.5a1.5 1.5 0 0 1 1.5-1.5h8a1.5 1.5 0 0 1 1.5 1.5V21M3.5 21h17"/><path d="M14.3 12h.01" stroke-width="2.6"/></symbol>
+    <symbol id="i-fridge" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M6 10h12M9.3 5.8v1.6M9.3 13v3"/></symbol>
+    <symbol id="i-kettle" viewBox="0 0 24 24"><path d="M5 20.5h12.5M6.3 20.5l1.3-9.5h7.8l1.3 9.5M9 11V8.8a2.5 2.5 0 0 1 5 0V11M16 13.5l3.3-2.4"/></symbol>
+    <symbol id="i-glass" viewBox="0 0 24 24"><path d="M8 3h8l-.4 5.3a3.6 3.6 0 0 1-7.2 0zM12 11.9V20.5M8.5 20.8h7"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2.5v19M3.8 7.3l16.4 9.4M20.2 7.3 3.8 16.7M9.5 4l2.5 2 2.5-2M9.5 20l2.5-2 2.5 2"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.6 12.5a9.5 9.5 0 0 1 12.8 0M8.8 16a5 5 0 0 1 6.4 0"/><path d="M12 19.6h.01" stroke-width="2.8"/></symbol>
+    <symbol id="i-shower" viewBox="0 0 24 24"><path d="M4.5 21V8a4 4 0 0 1 8 0v.5M8.5 8.5h8"/><path d="M10 12.5v.5M13 12.5v.5M16 12.5v.5M11.5 16v.5M14.5 16v.5M13 19.5v.5" stroke-width="2.2"/></symbol>
+    <symbol id="i-dryer" viewBox="0 0 24 24"><circle cx="9" cy="9.5" r="5.5"/><circle cx="9" cy="9.5" r="1.8"/><path d="M14.5 7.5h6v4h-6M8 15l1.2 6h3l-1-5.8"/></symbol>
+    <symbol id="i-bottle" viewBox="0 0 24 24"><path d="M10 2.5h4M12 2.5v3M9.5 9a2.5 2.5 0 0 1 2-3.5h1a2.5 2.5 0 0 1 2 3.5M8 9h8v10.5a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2zM8 13.5h8"/></symbol>
+    <symbol id="i-towel" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M5 8h14M5 16.5h14M9 16.5v4.5M15 16.5v4.5"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6.2 6.6 6.2 11.2a6.2 6.2 0 0 1-12.4 0C5.8 9.6 12 3 12 3z"/></symbol>
+    <symbol id="i-flower" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="2"/><path d="M12 3.2a2 2 0 0 1 2.8 2.1 2 2 0 0 1 .7 3.3 2 2 0 0 1-2.7 2.2A2 2 0 0 1 10 9.7a2 2 0 0 1-.6-3.3A2 2 0 0 1 12 3.2zM12 11.2V21M12 17.5c-1.6-2.2-4-3-6-2.3 1 2.4 3.7 3.3 6 2.3zM12 15.8c1.6-2.2 4-3 6-2.3-1 2.4-3.7 3.3-6 2.3z"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8.5" width="17" height="4" rx="1"/><path d="M5 12.5v8h14v-8M12 8.5v12M12 8.5C10.5 4 6.5 4.5 7.5 7c.5 1.3 2.6 1.5 4.5 1.5zM12 8.5c1.5-4.5 5.5-4 4.5-1.5-.5 1.3-2.6 1.5-4.5 1.5z"/></symbol>
+    <symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13.5" cy="4.2" r="1.9"/><path d="M9.5 21l2.2-6.2 2.8 2.7V21M7 12.3l2.6-3.8 4 .6 2 3.9 3 1M11.7 14.8l.8-5.5"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M3.5 16.5v-4l2-5.5h13l2 5.5v4zM3.5 12.5h17M3.5 16.5V19M20.5 16.5V19"/><path d="M7.5 14.5h.01M16.5 14.5h.01" stroke-width="2.6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s7-6.3 7-12a7 7 0 0 0-14 0c0 5.7 7 12 7 12z"/><circle cx="12" cy="9.5" r="2.6"/></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24"><path d="M10.5 13.5 3 11l1.5-2 7.5 1L16.5 4.5a1.8 1.8 0 0 1 2.6 2.6L13.5 11.5l1 7.5-2 1.5z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  </defs>
+</svg>
+
+<a class="sr-only" href="#main">Перейти к содержанию</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Редкая птица — наверх">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+      Редкая птица
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#rooms">Номера</a>
+      <a href="#yard">Двор</a>
+      <a href="#routes">Рядом</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#where">Как добраться</a>
+    </nav>
+    <a class="btn btn--call btn--sm head-call" data-call href="tel:+79000000000" aria-label="Позвонить Анне">
+      <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+      <span class="lbl">Позвонить</span><span class="num" data-phone-text>+7 (900) 000-00-00</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Абрау-Дюрсо · гостевой дом 18+</p>
+      <h1 class="wordmark">
+        <span>Редкая</span>
+        <span class="w2">птица<svg aria-hidden="true" style="--mark-body:#5A3E9E"><use href="#mark"/></svg></span>
+      </h1>
+      <p class="lead">Несколько номеров для двоих, сад с купелью и лавандой, а&nbsp;до&nbsp;озера Абрау — <b>3&nbsp;минуты лесной тропинкой</b>. Бронируем по-старому: звоните Анне, она расскажет про свободные даты.</p>
+      <div class="btn-row">
+        <a class="btn btn--call" data-call href="tel:+79000000000">
+          <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+          Позвонить Анне
+        </a>
+        <a class="chip-link" data-wa href="https://wa.me/79000000000" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp
+        </a>
+        <a class="chip-link" data-tg href="https://t.me/redkaya_ptitsa" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-tg"/></svg>Telegram
+        </a>
+      </div>
+      <div class="hero-meta">
+        <span class="rating-pill"><b>4,9</b> Яндекс · 24 отзыва</span>
+        <span class="rating-pill"><b>9,7</b> Островок · «Превосходно»</span>
+      </div>
+    </div>
+
+    <div class="collage">
+      <figure class="c1"><img src="../../assets/photos/house-wisteria.jpg" width="1024" height="683" alt="Дом «Редкая птица» весной: глициния на балконе, подвесные кресла-качели и стол на террасе" fetchpriority="high"></figure>
+      <figure class="c2"><img src="../../assets/photos/plunge-top.jpg" width="720" height="1280" alt="Купель во дворе с бирюзовой водой и ветками над ней"></figure>
+      <figure class="c3"><img src="../../assets/photos/cat-simona.jpg" width="720" height="1280" alt="Кошка Симона смотрит прямо в камеру"></figure>
+      <div class="sticker" aria-hidden="true">
+        <svg class="ring" viewBox="0 0 120 120">
+          <defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+          <text font-family="Onest, sans-serif" font-size="10.6" font-weight="700" fill="#1C1830"><textPath href="#circ" textLength="284" lengthAdjust="spacing">ТОЛЬКО ДЛЯ ВЗРОСЛЫХ · ДЕТИ С 12 ЛЕТ ·</textPath></text>
+        </svg>
+        <span class="core">18+</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <ul><li>3 минуты до озера</li><li>игристое Абрау в подарок</li><li>купель под деревьями</li><li>кошка Симона</li><li>тишина после 22:00</li><li>море в 20 минутах тропой</li></ul>
+    <ul><li>3 минуты до озера</li><li>игристое Абрау в подарок</li><li>купель под деревьями</li><li>кошка Симона</li><li>тишина после 22:00</li><li>море в 20 минутах тропой</li></ul>
+  </div>
+</div>
+
+<!-- WHY RARE -->
+<section class="section" id="why" aria-labelledby="why-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" style="color:var(--violet)"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg>Почему мы редкие</p>
+      <h2 class="h2" id="why-h">Пять причин, по&nbsp;которым гости возвращаются</h2>
+    </div>
+    <div class="reasons">
+      <article class="reason r1">
+        <span class="num">01</span>
+        <span class="big">4</span>
+        <h3>номера, а не корпус</h3>
+        <p>Камерный дом без ресепшена и длинных коридоров. Хозяева живут на втором этаже — рядом, но не над душой.</p>
+      </article>
+      <article class="reason r2">
+        <span class="num">02</span>
+        <span class="big">12+</span>
+        <h3>дом для взрослых</h3>
+        <p>Детей принимаем с 12 лет, животных не берём, после 22:00 — тишина. Вечером слышно сад, а не соседей.</p>
+      </article>
+      <article class="reason r3">
+        <span class="num">03</span>
+        <span class="big">3&nbsp;мин</span>
+        <h3>до озера Абрау</h3>
+        <p>По тропинке через лес — и сразу пляж. Сап, рыбалка, ретро-теплоход и фонтаны.</p>
+      </article>
+      <article class="reason r4 has-photo">
+        <span class="num">04</span>
+        <span class="big">Абрау</span>
+        <h3>игристое в подарок</h3>
+        <p>В номере ждёт бутылочка игристого и вода Абрау — комплимент от хозяев. Завод игристых вин в двух километрах.</p>
+        <figure class="ph"><img src="../../assets/photos/gift-abrau.jpg" width="960" height="1280" loading="lazy" alt="Бутылочка розового игристого Абрау-Дюрсо и вода в подарок от хозяев"></figure>
+      </article>
+      <article class="reason r5 has-photo">
+        <span class="num">05</span>
+        <span class="big">Симона</span>
+        <h3>кошка на полставки</h3>
+        <p>Встречает гостей, проверяет шезлонги, позирует для фото. В отзывах ей достаётся отдельное спасибо.</p>
+        <figure class="ph"><img src="../../assets/photos/cat-bench.jpg" width="960" height="1280" loading="lazy" alt="Кошка Симона отдыхает на скамейке в саду"></figure>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HOST -->
+<section class="section host" id="host" aria-labelledby="host-h">
+  <div class="wrap host-grid">
+    <div class="host-photos">
+      <figure><img src="../../assets/photos/terrace-swing.jpg" width="720" height="1280" loading="lazy" alt="Кресло-качели под балконом, каменная стена дома и лаванда"></figure>
+      <figure><img src="../../assets/photos/night-facade.jpg" width="960" height="1280" loading="lazy" alt="Вечерняя терраса с гирляндой, столиком и бутылкой игристого"></figure>
+    </div>
+    <div>
+      <p class="eyebrow" style="color:var(--violet)"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg>Дом и хозяйка</p>
+      <h2 class="h2 h2--md" id="host-h">Как в гостях у&nbsp;своих. Только с&nbsp;купелью</h2>
+      <p class="lead">«Прованс по-русски» — так гости называют наш дом. Новая мебель, живые цветы в номере, пледы на вечер. Анна с семьёй живёт на втором этаже: подскажет тропу к морю, расскажет, где ужинать, а иногда позовёт к общему столу.</p>
+      <blockquote class="pull">
+        <p>Хозяйка Анна обаятельная и приветливая, везде чувствуется её заботливая рука.</p>
+        <cite>Виктория К., август 2026</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ROOMS -->
+<section class="section" id="rooms" aria-labelledby="rooms-h">
+  <div class="wrap rooms-grid">
+    <div class="room-shots" data-gallery="rooms">
+      <button type="button" aria-label="Открыть фото: номер с белой кроватью и картинами с птицами"><img src="../../assets/photos/room-classic.jpg" width="1024" height="683" loading="lazy" alt="Номер: белая двуспальная кровать, картины с птицами на стенах, деревянные балки"></button>
+      <button type="button" aria-label="Открыть фото: номер в стиле прованс"><img src="../../assets/photos/room-provence-1.jpg" width="960" height="1280" loading="lazy" alt="Номер в стиле прованс: сиреневое покрывало, люстра, мини-кухня у окна"></button>
+      <button type="button" aria-label="Открыть фото: ванная комната"><img src="../../assets/photos/bath-2.jpg" width="960" height="1280" loading="lazy" alt="Своя ванная комната с душем в номере"></button>
+      <button type="button" aria-label="Открыть фото: мини-кухня"><img src="../../assets/photos/room-kitchenette.jpg" width="960" height="1280" loading="lazy" alt="Мини-кухня: холодильник, микроволновка, чайник и посуда"></button>
+      <button type="button" aria-label="Открыть фото: вид из окна"><img src="../../assets/photos/window-view.jpg" width="960" height="1280" loading="lazy" alt="Вид из панорамного окна номера на зелень и горы"></button>
+    </div>
+    <div>
+      <p class="eyebrow" style="color:var(--violet)"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg>Номера</p>
+      <h2 class="h2 h2--md" id="rooms-h">Комната для двоих со&nbsp;своим входом</h2>
+      <p class="lead" style="margin-bottom:24px">Все номера — двухместные, по 20&nbsp;м², с панорамными окнами. Различаются видом и отделкой; какой свободен на ваши даты — подскажет Анна.</p>
+      <ul class="room-types" aria-label="Категории номеров">
+        <li>Стандарт с видом на горы</li>
+        <li>Улучшенный с видом на горы</li>
+        <li>Бюджетный двухместный</li>
+      </ul>
+      <div class="spec">
+        <div><b>20 м²</b><span>площадь номера</span></div>
+        <div><b>160 см</b><span>кровать, ортопедический матрас</span></div>
+      </div>
+      <h3 class="sr-only">Что в номере</h3>
+      <ul class="checklist">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-window"/></svg>Панорамные окна</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-door"/></svg>Свой отдельный вход</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>Свежее бельё, пледы, тапочки</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-fridge"/></svg>Мини-кухня: холодильник, микроволновка</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-kettle"/></svg>Чайник, посуда для чая и кофе</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-glass"/></svg>Бокалы — для подарочного игристого</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-snow"/></svg>Кондиционер</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg>Безлимитный Wi-Fi</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-shower"/></svg>Своя ванная с душем</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-dryer"/></svg>Фен и полотенца</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-bottle"/></svg>Косметика, зубные наборы</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-drop"/></svg>Питьевая вода</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-flower"/></svg>Живые цветы</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg>Игристое и вода Абрау в подарок</li>
+      </ul>
+      <div class="price-cta">
+        <div class="p">от 6&nbsp;500&nbsp;₽ <small>за ночь за номер · минимум 2 ночи</small></div>
+        <a class="btn btn--call" data-call href="tel:+79000000000">
+          <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+          Узнать свободные даты
+        </a>
+      </div>
+      <p class="note">Телевизор есть не в каждом номере — если он важен, скажите Анне при звонке.</p>
+    </div>
+  </div>
+</section>
+
+<!-- YARD -->
+<section class="section yard" id="yard" aria-labelledby="yard-h">
+  <div class="wrap">
+    <div class="yard-head">
+      <div>
+      <p class="eyebrow"><svg class="mark" aria-hidden="true" style="--mark-body:#F6F1E7;--mark-eye:#1C1830"><use href="#mark"/></svg>Двор</p>
+      <h2 class="h2" id="yard-h">Сад, в котором остаёшься до&nbsp;темноты</h2>
+      </div>
+      <div>
+      <p class="lead">Лаванда, вид на гору, купель, которая прогревается на солнце. Утром — кофе на террасе, вечером — мангал в беседке и гирлянды над качелями.</p>
+      <ul class="yard-feats">
+        <li>Купель и шезлонги</li><li>Пергола</li><li>Кресла-качели</li><li>Беседка с мангалом</li><li>Летняя кухня</li><li>САП-борд в аренду</li><li>Парковка во дворе</li><li>Велопарковка</li><li>Прачечная</li>
+      </ul>
+      </div>
+    </div>
+  </div>
+  <div class="strip-wrap">
+    <div class="strip" id="yard-strip" data-gallery="yard" tabindex="0" aria-label="Фотографии двора, листаются вбок">
+      <button type="button" class="wide"><img src="../../assets/photos/house-wisteria-2.jpg" width="1024" height="683" loading="lazy" alt="Дом в цветущей глицинии и двор с террасой"><figcaption>Глициния в мае</figcaption></button>
+      <button type="button"><img src="../../assets/photos/garden-pool.jpg" width="960" height="1280" loading="lazy" alt="Купель среди зелени сада"><figcaption>Купель</figcaption></button>
+      <button type="button"><img src="../../assets/photos/pergola-loungers.jpg" width="720" height="1280" loading="lazy" alt="Шезлонги под деревянной перголой"><figcaption>Шезлонги под перголой</figcaption></button>
+      <button type="button"><img src="../../assets/photos/lavender.jpg" width="720" height="1280" loading="lazy" alt="Кусты лаванды у дома"><figcaption>Лаванда</figcaption></button>
+      <button type="button" class="wide"><img src="../../assets/photos/bbq-gazebo.jpg" width="1024" height="576" loading="lazy" alt="Деревянная беседка с мангалом и столом"><figcaption>Беседка с мангалом</figcaption></button>
+      <button type="button"><img src="../../assets/photos/swing-yard.jpg" width="720" height="1280" loading="lazy" alt="Подвесные кресла-качели во дворе"><figcaption>Качели</figcaption></button>
+      <button type="button"><img src="../../assets/photos/coffee-view.jpg" width="960" height="1280" loading="lazy" alt="Чашка кофе на террасе с видом на гору"><figcaption>Утренний кофе</figcaption></button>
+      <button type="button" class="wide"><img src="../../assets/photos/garden-deck.jpg" width="1280" height="960" loading="lazy" alt="Деревянный настил с двумя шезлонгами в окружении деревьев"><figcaption>Настил в зелени</figcaption></button>
+      <button type="button"><img src="../../assets/photos/terrace-table.jpg" width="960" height="1280" loading="lazy" alt="Столик на террасе в саду"><figcaption>Терраса</figcaption></button>
+      <button type="button"><img src="../../assets/photos/bbq-fire.jpg" width="960" height="1280" loading="lazy" alt="Огонь в мангале вечером"><figcaption>Вечер у мангала</figcaption></button>
+    </div>
+    <div class="wrap strip-ctrl">
+      <button type="button" class="round-btn prev" data-strip="yard-strip" data-dir="-1" aria-label="Предыдущие фото"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button type="button" class="round-btn next" data-strip="yard-strip" data-dir="1" aria-label="Следующие фото"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ROUTES -->
+<section class="section" id="routes" aria-labelledby="routes-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" style="color:var(--lake)"><svg class="mark" aria-hidden="true" style="--mark-body:#0D7472"><use href="#mark"/></svg>Маршруты от двери</p>
+      <h2 class="h2" id="routes-h">Озеро, море, винодельня. Всё&nbsp;в&nbsp;минутах</h2>
+    </div>
+    <div class="routes">
+      <article class="route accent">
+        <figure><img src="../../assets/photos/lake-sup.jpg" width="1280" height="960" loading="lazy" alt="САП-борд на озере Абрау"></figure>
+        <div class="body">
+          <span class="time"><svg class="icon" aria-hidden="true"><use href="#i-walk"/></svg>3–5 мин <small>пешком</small></span>
+          <h3>Озеро Абрау</h3>
+          <p>Тропинка через лес выводит прямо на пляж. Сап (можно взять у нас), рыбалка, ретро-теплоход, вечером — фонтаны.</p>
+        </div>
+      </article>
+      <article class="route">
+        <figure><img src="../../assets/photos/sea-coast.jpg" width="1280" height="960" loading="lazy" alt="Скалистый берег Чёрного моря у Абрау-Дюрсо"></figure>
+        <div class="body">
+          <span class="time"><svg class="icon" aria-hidden="true"><use href="#i-walk"/></svg>~20 мин <small>лесной тропой</small></span>
+          <h3>Море</h3>
+          <p>Или 5–7 минут на машине. Пляжи на выбор: Abrau Beach с понтона, «Диана», пирс или дикий берег в сторону Озереевки.</p>
+        </div>
+      </article>
+      <article class="route">
+        <figure><img src="../../assets/photos/lake-fountain.jpg" width="1280" height="960" loading="lazy" alt="Фонтан на озере Абрау"></figure>
+        <div class="body">
+          <span class="time"><svg class="icon" aria-hidden="true"><use href="#i-car"/></svg>7–10 мин <small>~2 км</small></span>
+          <h3>Завод игристых вин</h3>
+          <p>Центр Абрау-Дюрсо и Центр винного туризма: экскурсии, дегустации, набережная.</p>
+        </div>
+      </article>
+      <article class="route">
+        <figure><img src="../../assets/photos/view-mountains.jpg" width="1280" height="960" loading="lazy" alt="Лесистые горы над озером Абрау"></figure>
+        <div class="body">
+          <span class="time"><svg class="icon" aria-hidden="true"><use href="#i-walk"/></svg>рядом <small>старт тропы</small></span>
+          <h3>Маршрут №5 к «домику йоги»</h3>
+          <p>Пеший маршрут по горам над озером начинается неподалёку от дома.</p>
+        </div>
+      </article>
+      <article class="route">
+        <figure><img src="../../assets/photos/horse.jpg" width="960" height="1280" loading="lazy" alt="Лошадь для конной прогулки"></figure>
+        <div class="body">
+          <span class="time"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>в округе</span>
+          <h3>Конные прогулки, яхты, катамараны</h3>
+          <p>Если хочется не только лежать у купели. Где и у кого — Анна подскажет.</p>
+        </div>
+      </article>
+    </div>
+    <p class="swipe-hint">Листайте карточки вбок →</p>
+    <div class="airports">
+      <span><b>Аэропорт Геленджик</b> — 36 км</span>
+      <span><b>Аэропорт Анапа (Витязево)</b> — 41 км</span>
+      <span><b>Новороссийск</b> — рядом</span>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section reviews" id="reviews" aria-labelledby="reviews-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><svg class="mark" aria-hidden="true" style="--mark-body:#F6F1E7;--mark-eye:#5A3E9E;--mark-wing:#F2B43A"><use href="#mark"/></svg>Отзывы</p>
+      <h2 class="h2" id="reviews-h">«Спалось, как в&nbsp;детстве»</h2>
+    </div>
+    <div class="scores">
+      <div class="score"><b>4,9</b><span>Яндекс Путешествия · 24&nbsp;отзыва</span></div>
+      <div class="score"><b>9,7</b><span>Островок · «Превосходно»</span></div>
+      <div class="score"><b>8,6</b><span>Tropki.ru</span></div>
+    </div>
+    <div class="quotes">
+      <blockquote class="quote big">
+        <p>Открываем дверь номера — а на горизонте только горы, лес и природные звуки. Спалось, как в детстве.</p>
+        <footer><b>Арина К.</b> · июль 2026</footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>Это возможность по-настоящему выдохнуть… Интерьер, в который вложена душа — такой уютный «прованс по-русски».</p>
+        <footer><b>Инна</b> · сентябрь 2026</footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>Всё продумано до мелочей… презент в виде шампанского от Абрау-Дюрсо… даже позвали на совместный ужин.</p>
+        <footer><b>Daniil</b> · сентябрь 2026</footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>Чувствуем себя как в гостях у близких людей… вечерние посиделки в прекрасном саду.</p>
+        <footer><b>Оливка</b> · август 2026</footer>
+      </blockquote>
+      <blockquote class="quote big">
+        <p>Территория утопает в зелени, с уютного заднего дворика открывается шикарный вид на гору.</p>
+        <footer><b>Евгения К.</b> · август 2026 · и отдельное спасибо кошке Симке</footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>Отдыхаем уже не первый год… рады, что однажды случайно нашли вас.</p>
+        <footer><b>Татьяна В.</b> · июль 2026</footer>
+      </blockquote>
+    </div>
+    <p class="swipe-hint" style="color:rgba(255,255,255,.85)">Листайте отзывы вбок →</p>
+    <div class="after">
+      <a class="btn btn--ochre" data-call href="tel:+79000000000">
+        <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+        Хочу так же — позвонить
+      </a>
+      <p>Отзывы — с Яндекс Путешествий, Островка и Tropki.ru.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RULES + FAQ -->
+<section class="section" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" style="color:var(--violet)"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg>Правила дома</p>
+      <h2 class="h2" id="faq-h">Коротко и&nbsp;честно</h2>
+    </div>
+    <div class="rules">
+      <div class="rule fill"><b>12+</b><span>Дом для взрослых, дети — с 12 лет</span></div>
+      <div class="rule"><b>Без зверей</b><span>Животных не принимаем: место кошки уже занято</span></div>
+      <div class="rule"><b>22:00</b><span>После — тишина во дворе</span></div>
+      <div class="rule"><b>14 / 12</b><span>Заезд с 14:00, выезд до 12:00</span></div>
+      <div class="rule"><b>2 ночи</b><span>Минимальный срок проживания</span></div>
+      <div class="rule"><b>Курение</b><span>Только в отведённых местах</span></div>
+    </div>
+
+    <div class="faq-grid">
+      <div>
+        <h3 class="h2" style="font-size:clamp(26px,4vw,40px)">Частые вопросы</h3>
+        <p class="lead" style="font-size:17px">Не нашли ответ? Проще всего спросить Анну по телефону — это быстрее, чем переписка.</p>
+        <div class="btn-row" style="margin-top:20px">
+          <a class="btn btn--call btn--sm" data-call href="tel:+79000000000"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Спросить Анну</a>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Можно с детьми?<span class="pm" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+          <div class="ans"><p>С 12 лет — да. Младше — нет: дом задуман для тихого взрослого отдыха.</p></div>
+        </details>
+        <details>
+          <summary>А с собакой или кошкой?<span class="pm" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+          <div class="ans"><p>К сожалению, нет — с животными не принимаем. Во дворе живёт наша кошка Симона.</p></div>
+        </details>
+        <details>
+          <summary>Есть парковка?<span class="pm" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+          <div class="ans"><p>Да, на территории дома. Для велосипедов — отдельная велопарковка.</p></div>
+        </details>
+        <details>
+          <summary>Во сколько заезд и выезд?<span class="pm" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+          <div class="ans"><p>Заезд с 14:00, выезд до 12:00. Если прилетаете ночью — заселим в любое время, договоритесь заранее.</p></div>
+        </details>
+        <details>
+          <summary>На сколько ночей можно приехать?<span class="pm" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+          <div class="ans"><p>Минимум на 2 ночи. Цена — от 6&nbsp;500&nbsp;₽ за ночь за номер; точную на ваши даты назовёт Анна.</p></div>
+        </details>
+        <details>
+          <summary>Как добраться без машины?<span class="pm" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+          <div class="ans"><p>Можно, но честно: дом стоит на рельефе, и на машине удобнее. Ближайшие аэропорты — Геленджик (36&nbsp;км) и Анапа (41&nbsp;км), рядом Новороссийск. Позвоните — Анна подскажет, как лучше доехать из вашей точки.</p></div>
+        </details>
+        <details>
+          <summary>Что есть во дворе?<span class="pm" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+          <div class="ans"><p>Купель с шезлонгами, пергола, кресла-качели, беседка с мангалом, летняя кухня и столики на террасе. Есть прачечная и Wi-Fi по всей территории, а САП-борд для озера можно взять в аренду.</p></div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="section location" id="where" aria-labelledby="where-h">
+  <div class="wrap loc-grid">
+    <div>
+      <p class="eyebrow" style="color:var(--lake)"><svg class="mark" aria-hidden="true" style="--mark-body:#0D7472"><use href="#mark"/></svg>Как добраться</p>
+      <h2 class="h2" id="where-h">Где гнездо</h2>
+      <p class="addr">село Абрау-Дюрсо, ул.&nbsp;имени Петра Косенко,&nbsp;11</p>
+      <p style="margin:0;color:var(--ink-2)">Краснодарский край, г.о. Новороссийск</p>
+      <ul class="loc-list">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-car"/></svg><span>Удобнее всего на машине — дом стоит на склоне. Парковка во дворе.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-plane"/></svg><span>Геленджик — 36 км, Анапа (Витязево) — 41 км.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Заселение круглосуточно — по договорённости.</span></li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn--call" data-call href="tel:+79000000000"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Позвонить и уточнить дорогу</a>
+        <a class="chip-link" href="https://yandex.ru/maps/?pt=37.591685,44.682908&amp;z=16&amp;l=map" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Яндекс Карты</a>
+      </div>
+    </div>
+    <div class="map">
+      <iframe title="Карта: гостевой дом «Редкая птица», Абрау-Дюрсо" loading="lazy" src="https://yandex.ru/map-widget/v1/?ll=37.591685%2C44.682908&amp;z=15&amp;pt=37.591685%2C44.682908%2Cpm2vvl" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="section final" id="call" aria-labelledby="call-h">
+  <svg class="mark-bg" viewBox="0 0 64 64" aria-hidden="true" style="--mark-crest:#1C1830;--mark-beak:#1C1830;--mark-wing:#1C1830;--mark-eye:#F2B43A"><use href="#mark"/></svg>
+  <div class="wrap" style="position:relative">
+    <p class="eyebrow">Бронирование — по телефону</p>
+    <h2 id="call-h">Позвонить<br>Анне</h2>
+    <p class="lead">Назовите даты — Анна скажет, какой номер свободен, сколько стоит и как удобнее доехать. Без форм, предоплат на сайте и ожидания ответа.</p>
+    <a class="bignum" data-call data-copyable href="tel:+79000000000" aria-label="Позвонить по номеру">
+      <span data-phone-text>+7 (900) 000-00-00</span>
+      <span class="hint copy-hint"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>скопировать</span>
+    </a>
+    <div class="btn-row">
+      <a class="btn btn--call" data-call href="tel:+79000000000"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Позвонить</a>
+      <a class="chip-link" data-wa href="https://wa.me/79000000000" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+      <a class="chip-link" data-tg href="https://t.me/redkaya_ptitsa" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-tg"/></svg>Telegram</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#top" style="margin-bottom:12px"><svg class="mark" aria-hidden="true" style="--mark-body:#F6F1E7;--mark-eye:#1C1830"><use href="#mark"/></svg>Редкая птица</a>
+      <p>Гостевой дом · Краснодарский край, г.о. Новороссийск, с. Абрау-Дюрсо, ул. имени Петра Косенко, 11</p>
+      <p>Номер в реестре классифицированных средств размещения: С232025018773</p>
+    </div>
+    <p>© <span id="year">2026</span> Редкая птица · <a data-call href="tel:+79000000000" data-phone-text>+7 (900) 000-00-00</a></p>
+  </div>
+</footer>
+
+<!-- Мобильная панель звонка -->
+<nav class="callbar" aria-label="Связаться">
+  <a class="cb-call" data-call href="tel:+79000000000"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Позвонить Анне</a>
+  <a class="cb-wa" data-wa href="https://wa.me/79000000000" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg></a>
+  <a class="cb-tg" data-tg href="https://t.me/redkaya_ptitsa" target="_blank" rel="noopener" aria-label="Написать в Telegram"><svg class="icon" aria-hidden="true"><use href="#i-tg"/></svg></a>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog class="lightbox" id="lightbox" aria-label="Просмотр фотографий">
+  <div class="lb-inner">
+    <div class="lb-top">
+      <span id="lb-count"></span>
+      <button type="button" class="round-btn" id="lb-close" aria-label="Закрыть"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="lb-stage"><img id="lb-img" alt=""></div>
+    <div class="lb-bottom">
+      <button type="button" class="round-btn prev" id="lb-prev" aria-label="Предыдущее фото"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button type="button" class="round-btn" id="lb-next" aria-label="Следующее фото"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  "use strict";
+  /* ---- Контакты: единственный источник — JSON-LD #contact-data в <head> ---- */
+  var data = {};
+  try { data = JSON.parse(document.getElementById("contact-data").textContent); } catch(e){}
+  var phoneText = data.telephone || "";
+  var digits = phoneText.replace(/\D/g, "");
+  var tel = "tel:+" + digits;
+  var wa = "https://wa.me/" + digits;
+  var tg = (data.sameAs || []).filter(function(u){ return /t\.me\//.test(u); })[0] || "#call";
+
+  function each(sel, fn){ Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
+  each("[data-call]", function(a){ a.href = tel; });
+  each("[data-wa]", function(a){ a.href = wa; });
+  each("[data-tg]", function(a){ a.href = tg; });
+  each("[data-phone-text]", function(el){ el.textContent = phoneText; });
+
+  /* ---- Копирование номера на десктопе ---- */
+  var toast = document.getElementById("toast"), tTimer;
+  function showToast(msg){
+    toast.textContent = msg; toast.classList.add("show");
+    clearTimeout(tTimer); tTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+  function copy(text){
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function(res, rej){
+      var ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", "");
+      ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy") ? res() : rej(); } catch(e){ rej(e); } finally { ta.remove(); }
+    });
+  }
+  var desktop = window.matchMedia("(hover: hover) and (pointer: fine)");
+  each(".copy-hint", function(h){ if (!desktop.matches) h.hidden = true; });
+  each("[data-copyable]", function(a){
+    a.addEventListener("click", function(e){
+      if (!desktop.matches) return;          // на телефоне — обычный звонок
+      e.preventDefault();
+      copy(phoneText).then(function(){ showToast("Номер скопирован: " + phoneText); },
+                           function(){ showToast(phoneText); });
+    });
+  });
+
+  /* ---- Лента фото ---- */
+  each("[data-strip]", function(btn){
+    btn.addEventListener("click", function(){
+      var s = document.getElementById(btn.getAttribute("data-strip"));
+      s.scrollBy({ left: Number(btn.getAttribute("data-dir")) * s.clientWidth * 0.8, behavior: "smooth" });
+    });
+  });
+
+  /* ---- Лайтбокс ---- */
+  var lb = document.getElementById("lightbox"), lbImg = document.getElementById("lb-img"),
+      lbCount = document.getElementById("lb-count"), list = [], idx = 0;
+  function render(){
+    var img = list[idx];
+    lbImg.src = img.currentSrc || img.src; lbImg.alt = img.alt;
+    lbCount.textContent = (idx + 1) + " / " + list.length;
+  }
+  function open(gallery, i){
+    list = Array.prototype.slice.call(gallery.querySelectorAll("img")); idx = i; render();
+    if (typeof lb.showModal === "function") lb.showModal(); else lb.setAttribute("open", "");
+  }
+  function step(d){ idx = (idx + d + list.length) % list.length; render(); }
+  each("[data-gallery]", function(g){
+    Array.prototype.forEach.call(g.querySelectorAll("button"), function(b, i){
+      b.addEventListener("click", function(){ open(g, i); });
+    });
+  });
+  document.getElementById("lb-close").addEventListener("click", function(){ lb.close(); });
+  document.getElementById("lb-prev").addEventListener("click", function(){ step(-1); });
+  document.getElementById("lb-next").addEventListener("click", function(){ step(1); });
+  lb.addEventListener("click", function(e){ if (e.target === lb || e.target.classList.contains("lb-stage")) lb.close(); });
+  lb.addEventListener("keydown", function(e){
+    if (e.key === "ArrowRight") step(1);
+    if (e.key === "ArrowLeft") step(-1);
+  });
+  var x0 = null;
+  lb.addEventListener("touchstart", function(e){ x0 = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener("touchend", function(e){
+    if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1); x0 = null;
+  });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
